@@ -1,0 +1,4 @@
+__pycache__/
+rust/target/
+emoji_qr.svg
+.rust-local/
